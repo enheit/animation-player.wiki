@@ -1,16 +1,16 @@
 AnimationPlayerElement API
 
-id
-mountTime
-unmountTime
-updateStartTime
-updateEndTime
-duration
+id  
+mountTime  
+unmountTime  
+updateStartTime  
+updateEndTime  
+duration  
 
-onMount
-onBeforeUpdate
-onAfterUpdate
-onUnmount
-onPlay
-onPause
-update
+onMount  
+onBeforeUpdate  
+onAfterUpdate  
+onUnmount  
+onPlay  
+onPause  
+update  
