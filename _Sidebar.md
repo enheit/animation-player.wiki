@@ -1,6 +1,7 @@
 Animation Player
 
-* Examples
+* [Home](https://github.com/enheit/animation-player/wiki)
+* [Examples](https://github.com/enheit/animation-player/wiki/Examples)
 
 API
 
