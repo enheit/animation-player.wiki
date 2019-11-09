@@ -1,80 +1,80 @@
 ### API Reference
 
-[Properties](#asd)  
-* [player.**defaultSpeed**](#asd)  
-* [player.**speed**](#asd)  
-* [player.**speedScale**](#asd)  
-* [player.**maxSpeed**](#asd)  
-* [player.**minSPeed**](#asd)  
-* [player.**startTime**](#asd)  
-* [player.**endTime**](#asd)  
+[Properties](#properties)  
+* [player.**defaultSpeed**](#defaultSpeed)  
+* [player.**speed**](#speed)  
+* [player.**speedScale**](#speedScale)  
+* [player.**maxSpeed**](#maxSpeed)  
+* [player.**minSpeed**](#minSPeed)  
+* [player.**startTime**](#startTime)  
+* [player.**endTime**](#endTime)  
 
-[Methods](#asd)  
-* [player.**play**](#asd)  
-* [player.**pause**](#asd)  
-* [player.**stop**](#asd)  
-* [player.**increaseSpeed**](#asd)  
-* [player.**decreaseSpeed**](#asd)  
-* [player.**resetSpeed**](#asd)  
-* [player.**from**](#asd)  
-* [player.**createTimeline**](#asd)  
-* [player.**removeTimeline**](#asd)  
-* [player.**removeAllTimelines**](#asd)  
-* [player.**clearTimeline**](#asd)  
-* [player.**createElement**](#asd)  
-* [player.**addElement**](#asd)  
-* [player.**removeElement**](#asd)  
-* [player.**onPlay**](#asd)  
-* [player.**onPause**](#asd)  
-* [player.**onStop**](#asd)  
-* [player.**onFinish**](#asd)  
-* [player.**updateTimings**](#asd)  
-* [player.**update**](#asd)  
+[Methods](#methods)  
+* [player.**play**](#play)  
+* [player.**pause**](#pause)  
+* [player.**stop**](#stop)  
+* [player.**increaseSpeed**](#increaseSpeed)  
+* [player.**decreaseSpeed**](#decreaseSpeed)  
+* [player.**resetSpeed**](#resetSpeed)  
+* [player.**from**](#from)  
+* [player.**createTimeline**](#createTimeline)  
+* [player.**removeTimeline**](#removeTimeline)  
+* [player.**removeAllTimelines**](#removeAllTimelines)  
+* [player.**clearTimeline**](#clearTimeline)  
+* [player.**createElement**](#createElement)  
+* [player.**addElement**](#addElement)  
+* [player.**removeElement**](#removeElement)  
+* [player.**onPlay**](#onPlay)  
+* [player.**onPause**](#onPause)  
+* [player.**onStop**](#onStop)  
+* [player.**onFinish**](#onFinish)  
+* [player.**updateTimings**](#updateTimings)  
+* [player.**update**](#update)  
 
 ### Properties
-[#](#asd) player.**defaultSpeed**
+<a name="defaultSpeed">[#](#defaultSpeed)</a> player.**defaultSpeed**
 
 Description goes here
 
 Default value: -1  
 Type: number 
 
-[#](#asd) player.**speed**
+<a name="speed">[#](#speed)</a> player.**speed**
 
 Description goes here
 
 Default value: -1  
 Type: number 
 
-[#](#asd) player.**speedScale**
+<a name="speedScale">[#](#speedScale)</a> player.**speedScale**
 
 Description goes here
 
 Default value: -1  
 Type: number 
 
-[#](#asd) player.**maxSpeed**
+<a name="maxSpeed">[#](#maxSpeed)</a> player.**maxSpeed**
 
 Description goes here
 
 Default value: -1  
 Type: number 
 
-[#](#asd) player.**minSpeed**
+<a name="minSpeed">[#](#minSpeed)</a> player.**minSpeed**
 
 Description goes here
 
 Default value: -1  
 Type: number 
 
-[#](#asd) player.**startTime**
+<a name="startTime">[#](#startTime)</a> player.**startTime**
 
 Description goes here
 
 Default value: -1  
 Type: number 
 
-[#](#asd) player.**endTime**
+<a name="endTime">[#](#endTime)</a> player.**endTime**
 
 Description goes here
 
@@ -83,7 +83,7 @@ Type: number
 
 ### Methods
 
-[#](#asd) player.**play()**
+<a name="play">[#](#play)</a> player.**play()**
 
 Description goes here
 
@@ -101,7 +101,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**pause()**
+<a name="pause">[#](#pause)</a> player.**pause()**
 
 Description goes here
 
@@ -119,7 +119,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**stop()**
+<a name="stop">[#](#stop)</a> player.**stop()**
 
 Description goes here
 
@@ -137,7 +137,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**increaseSpeed()**
+<a name="increaseSpeed">[#](#increaseSpeed)</a> player.**increaseSpeed()**
 
 Description goes here
 
@@ -155,7 +155,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**decreaseSpeed()**
+<a name="decreaseSpeed">[#](#decreaseSpeed)</a> player.**decreaseSpeed()**
 
 Description goes here
 
@@ -173,7 +173,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**resetSpeed()**
+<a name="resetSpeed">[#](#resetSpeed)</a> player.**resetSpeed()**
 
 Description goes here
 
@@ -191,7 +191,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**from(elapsedTime[, isNormalized])**
+<a name="from">[#](#from)</a> player.**from(elapsedTime[, isNormalized])**
 
 Description goes here
 
@@ -214,7 +214,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**createTimeline()**
+<a name="createTimeline">[#](#createTimeline)</a> player.**createTimeline()**
 
 Description goes here
 
@@ -232,7 +232,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**removeTimeline(id)**
+<a name="removeTimeline">[#](#removeTimeline)</a> player.**removeTimeline(id)**
 
 Description goes here
 
@@ -254,7 +254,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**removeAllTimelines()**
+<a name="removeAllTimelines">[#](#removeAllTimelines)</a> player.**removeAllTimelines()**
 
 Description goes here
 
@@ -272,7 +272,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**clearTimeline(id)**
+<a name="clearTimeline">[#](#clearTimeline)</a> player.**clearTimeline(id)**
 
 Description goes here
 
@@ -294,7 +294,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**createElement(elementConfig[, timelineId])**
+<a name="createElement">[#](#createElement)</a> player.**createElement(elementConfig[, timelineId])**
 
 Description goes here
 
@@ -317,7 +317,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**addElement(elementConfig[, timelineId])**
+<a name="addElement">[#](#addElement)</a> player.**addElement(elementConfig[, timelineId])**
 
 Description goes here
 
@@ -340,7 +340,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**removeElement(id[, timelineId])**
+<a name="removeElement">[#](#removeElement)</a> player.**removeElement(id[, timelineId])**
 
 Description goes here
 
@@ -363,7 +363,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**onPlay(callback)**
+<a name="onPlay">[#](#onPlay)</a> player.**onPlay(callback)**
 
 Description goes here
 
@@ -385,7 +385,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**onPause(callback)**
+<a name="onPause">[#](#onPause)</a> player.**onPause(callback)**
 
 Description goes here
 
@@ -407,7 +407,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**onStop(callback)**
+<a name="onStop">[#](#onStop)</a> player.**onStop(callback)**
 
 Description goes here
 
@@ -429,7 +429,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**onFinish(callback)**
+<a name="onFinish">[#](#onFinish)</a> player.**onFinish(callback)**
 
 Description goes here
 
@@ -451,7 +451,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**updateTimings()**
+<a name="updateTimings">[#](#updateTimings)</a> player.**updateTimings()**
 
 Description goes here
 
@@ -469,7 +469,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) player.**update()**
+<a name="update">[#](#update)</a> player.**update()**
 
 Description goes here
 
