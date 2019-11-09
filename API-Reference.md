@@ -35,16 +35,19 @@
 
 ## [AnimationPlayerTimeline](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline)
 
-* id  
-* startTime  
-* endTime  
-* duration  
-* addElement  
-* removeElement  
-* removeAllElements  
-* getElement  
-* getAllElements  
-* update  
+[Properties](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline#properties)
+* [timeline.**id**](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline#id)  
+* [timeline.**startTime**](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline#startTime)  
+* [timeline.**endTime**](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline#endTime)  
+* [timeline.**duration**](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline#durationsd)
+
+[Methods](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline#methods)
+* [timeline.**addElement**](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline#addElement)  
+* [timeline.**removeElement**](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline#removeElement)  
+* [timeline.**removeAllElements**](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline#removeAllElements)  
+* [timeline.**getElement**](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline#getElement)  
+* [timeline.**getAllElements**](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline#getAllElements)  
+* [timeline.**update**](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline#update)  
 
 ## [AnimationPlayerElement](https://github.com/enheit/animation-player/wiki/AnimationPlayerElement)
 
