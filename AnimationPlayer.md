@@ -213,3 +213,276 @@ Example
 ```javascript
 // Example goes here
 ```
+
+[#](#asd) player.**createTimeline()**
+
+Description goes here
+
+> Note goes here
+
+Typings
+
+```
+createTimeline(): number
+```
+
+Example
+
+```javascript
+// Example goes here
+```
+
+[#](#asd) player.**removeTimeline(id)**
+
+Description goes here
+
+> Note goes here
+
+Parameters
+
+id (optional) - Parameter desc goes here
+
+Typings
+
+```
+removeTimeline(id?: number): void
+```
+
+Example
+
+```javascript
+// Example goes here
+```
+
+[#](#asd) player.**removeAllTimelines()**
+
+Description goes here
+
+> Note goes here
+
+Typings
+
+```
+removeAllTimelines(): void
+```
+
+Example
+
+```javascript
+// Example goes here
+```
+
+[#](#asd) player.**clearTimeline(id)**
+
+Description goes here
+
+> Note goes here
+
+Parameters
+
+id (optional) - Parameter desc goes here
+
+Typings
+
+```
+clearTimeline(id?: number): void
+```
+
+Example
+
+```javascript
+// Example goes here
+```
+
+[#](#asd) player.**createElement(elementConfig[, timelineId])**
+
+Description goes here
+
+> Note goes here
+
+Parameters
+
+elementConfig (required) - Parameter desc goes here
+timelineId (optional) - Parameter desc goes here
+
+Typings
+
+```
+createElement(eleemntConfig: ElementConfig, timelineId?: number): AnimationPlayerElement
+```
+
+Example
+
+```javascript
+// Example goes here
+```
+
+[#](#asd) player.**addElement(elementConfig[, timelineId])**
+
+Description goes here
+
+> Note goes here
+
+Parameters
+
+elementConfig (required) - Parameter desc goes here
+timelineId (optional) - Parameter desc goes here
+
+Typings
+
+```
+addElement(eleemntConfig: ElementConfig, timelineId?: number): void
+```
+
+Example
+
+```javascript
+// Example goes here
+```
+
+[#](#asd) player.**removeElement(id[, timelineId])**
+
+Description goes here
+
+> Note goes here
+
+Parameters
+
+id (required) - Parameter desc goes here
+timelineId (optional) - Parameter desc goes here
+
+Typings
+
+```
+removeElement(id: number, timelineId?: number): void
+```
+
+Example
+
+```javascript
+// Example goes here
+```
+
+[#](#asd) player.**onPlay(callback)**
+
+Description goes here
+
+> Note goes here
+
+Parameters
+
+callback (required) - Parameter desc goes here
+
+Typings
+
+```
+onPlay(() => void): void
+```
+
+Example
+
+```javascript
+// Example goes here
+```
+
+[#](#asd) player.**onPause(callback)**
+
+Description goes here
+
+> Note goes here
+
+Parameters
+
+callback (required) - Parameter desc goes here
+
+Typings
+
+```
+onPause(() => void): void
+```
+
+Example
+
+```javascript
+// Example goes here
+```
+
+[#](#asd) player.**onStop(callback)**
+
+Description goes here
+
+> Note goes here
+
+Parameters
+
+callback (required) - Parameter desc goes here
+
+Typings
+
+```
+onStop(() => void): void
+```
+
+Example
+
+```javascript
+// Example goes here
+```
+
+[#](#asd) player.**onFinish(callback)**
+
+Description goes here
+
+> Note goes here
+
+Parameters
+
+callback (required) - Parameter desc goes here
+
+Typings
+
+```
+onFinish(() => void): void
+```
+
+Example
+
+```javascript
+// Example goes here
+```
+
+[#](#asd) player.**updateTimings()**
+
+Description goes here
+
+> Note goes here
+
+Typings
+
+```
+updateTimings(): void
+```
+
+Example
+
+```javascript
+// Example goes here
+```
+
+[#](#asd) player.**update()**
+
+Description goes here
+
+> Note goes here
+
+Typings
+
+```
+update(): void
+```
+
+Example
+
+```javascript
+// Example goes here
+```
