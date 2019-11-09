@@ -282,7 +282,7 @@ timeline.update(1000); // element onMount, onUpdate
 timeline.update(1500); // element onUpdate
 timeline.update(2000); // element onUnmount
 timeline.update(2500);
-timeline.update(3000); // element2 onMount
+timeline.update(3000); // element2 onMount, onUpdate
 timeline.update(3500); // element2 onUpdate
 timeline.update(4000); // element2 onUnmount
 ```
