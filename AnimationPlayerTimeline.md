@@ -15,28 +15,28 @@
 * [timeline.**update**](#asd)  
 
 ### Properties
-[#](#asd) _(readonly)_ element.**id**
+[#](#asd) _(readonly)_ timeline.**id**
 
 Description goes here
 
 Default value: -1  
 Type: number 
 
-[#](#asd) element.**startTime**
+[#](#asd) timeline.**startTime**
 
 Description goes here
 
 Default value: -1  
 Type: number 
 
-[#](#asd) element.**endTime**
+[#](#asd) timeline.**endTime**
 
 Description goes here
 
 Default value: -1  
 Type: number 
 
-[#](#asd) element.**duration**
+[#](#asd) timeline.**duration**
 
 Description goes here
 
@@ -45,7 +45,7 @@ Type: number
 
 ### Methods
 
-[#](#asd) element.**addElement(element)**
+[#](#asd) timeline.**addElement(element)**
 
 Description goes here
 
@@ -67,7 +67,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) element.**removeElement(id)**
+[#](#asd) timeline.**removeElement(id)**
 
 Description goes here
 
@@ -89,7 +89,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) element.**removeAllElements()**
+[#](#asd) timeline.**removeAllElements()**
 
 Description goes here
 
@@ -107,7 +107,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) element.**getElement(id)**
+[#](#asd) timeline.**getElement(id)**
 
 Description goes here
 
@@ -129,7 +129,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) element.**getAllElements()**
+[#](#asd) timeline.**getAllElements()**
 
 Description goes here
 
@@ -147,7 +147,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) element.**update(elapsedTime)**
+[#](#asd) timeline.**update(elapsedTime)**
 
 Description goes here
 
