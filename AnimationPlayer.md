@@ -1,30 +1,32 @@
-AnimationPlayer API
+### API Reference
 
-defaultSpeed  
-speed  
-speedScale  
-maxSpeed  
-minSPeed  
-startTime  
-endTime  
+[Properties](#asd)  
+* [player.**defaultSpeed**](#asd)  
+* [player.**speed**](#asd)  
+* [player.**speedScale**](#asd)  
+* [player.**maxSpeed**](#asd)  
+* [player.**minSPeed**](#asd)  
+* [player.**startTime**](#asd)  
+* [player.**endTime**](#asd)  
 
-play  
-pause  
-stop  
-increaseSpeed  
-decreaseSpeed  
-resetSpeed  
-from  
-createTimeline  
-removeTimeline  
-removeAllTimelines  
-clearTimeline  
-createElement  
-addElement  
-removeElement  
-onPlay  
-onPause  
-onStop  
-onFinish  
-updateTimings  
-update  
+[Methods](#asd)  
+* [player.**play**](#asd)  
+* [player.**pause**](#asd)  
+* [player.**stop**](#asd)  
+* [player.**increaseSpeed**](#asd)  
+* [player.**decreaseSpeed**](#asd)  
+* [player.**resetSpeed**](#asd)  
+* [player.**from**](#asd)  
+* [player.**createTimeline**](#asd)  
+* [player.**removeTimeline**](#asd)  
+* [player.**removeAllTimelines**](#asd)  
+* [player.**clearTimeline**](#asd)  
+* [player.**createElement**](#asd)  
+* [player.**addElement**](#asd)  
+* [player.**removeElement**](#asd)  
+* [player.**onPlay**](#asd)  
+* [player.**onPause**](#asd)  
+* [player.**onStop**](#asd)  
+* [player.**onFinish**](#asd)  
+* [player.**updateTimings**](#asd)  
+* [player.**update**](#asd)  
