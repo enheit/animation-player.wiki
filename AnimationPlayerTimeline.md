@@ -247,7 +247,7 @@ Update elements of the timeline
 
 Parameters
 
-elapsedTime _(required)_ - describe parameter
+elapsedTime _(required)_ - The number that represent how much time has passed (in ms).
 
 Typings
 
