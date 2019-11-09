@@ -190,11 +190,91 @@ element.update(4000);
 
 [#](#asd) element.**onBeforeUpdate(callback)**
 
-Is a lifecycle hook that will trigger callback function when element is before update time and after mount time.
+Is a lifecycle hook that will trigger callback function **only once** when element is before update time and after mount time. This callback will not be triggered if element has never been mounted to the timeline.
+
+> Note that this callback is used internally by AnimationPlayerElement. You can override default callback by registering your own.
+
+Parameters
+
+callback _(required)_ - is a function that will be called only once when element has mounted to the timeline and should receive update before updating phase (Triggers between `mountTime` and `updateStartTime`).
+
+Typings
+
+```
+onBeforeUpdate((progress: number) => void): void
+```
+
+Example
+
+```javascript
+// Create config file for AnimationPlayerElement
+const config = {
+  mountTime: 1000,
+  updateStartTime: 2000,
+  updateEndTime: 3000,
+  unmountTime: 4000,
+};
+
+// Create AnimationPlayerElement
+const element = AnimationPlayerElement(config);
+
+// Override default onBeforeUpdate callback by providing our own
+element.onBeforeUpdate((progress) => {
+   console.log('The onBeforeUpdate has triggered!', progress);
+});
+
+// Start to update element
+// Note: The update function receives elapsed seconds as argument in milliseconds.
+element.update(1000);
+element.update(1200); // onBeforeUpdate callback has been triggered
+element.update(1300);
+element.update(1400);
+
+```
 
 [#](#asd) element.**onAfterUpdate(callback)**
 
-Is a lifecycle hook that will trigger callback function when element is after update time and before unmount time.
+Is a lifecycle hook that will trigger callback function **only once** when element is after update time and before unmount time. This callback will not be triggered if element has never been mounted to the timeline.
+
+> Note that this callback is used internally by AnimationPlayerElement. You can override default callback by registering your own.
+
+Parameters
+
+callback _(required)_ - is a function that will be called only once when element has mounted to the timeline and should receive update after updating phase (Triggers between `updateEndTime` and `unmountTime`).
+
+Typings
+
+```
+onAfterUpdate((progress: number) => void): void
+```
+
+Example
+
+```javascript
+// Create config file for AnimationPlayerElement
+const config = {
+  mountTime: 1000,
+  updateStartTime: 2000,
+  updateEndTime: 3000,
+  unmountTime: 4000,
+};
+
+// Create AnimationPlayerElement
+const element = AnimationPlayerElement(config);
+
+// Override default onBeforeUpdate callback by providing our own
+element.onBeforeUpdate((progress) => {
+   console.log('The onBeforeUpdate has triggered!', progress);
+});
+
+// Start to update element
+// Note: The update function receives elapsed seconds as argument in milliseconds.
+element.update(1000);
+element.update(3200); // onAfterUpdate callback has been triggered
+element.update(3300);
+element.update(3400);
+
+```
 
 [#](#asd) element.**update(elapsedTime)**
 
