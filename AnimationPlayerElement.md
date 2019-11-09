@@ -1,58 +1,58 @@
-### API Reference
-[Properties](#properties)
-* [element.**id**](#asd)
-* [element.**mountTime**](#asd)
-* [element.**unmountTime**](#asd)
-* [element.**updateStartTime**](#asd)
-* [element.**updateEndTime**](#asd)
-* [element.**duration**](#asd)
+### API Reference  
+[Properties](#properties)  
+* [element.**id**](#id)  
+* [element.**mountTime**](#mountTime)  
+* [element.**unmountTime**](#unmountTime)  
+* [element.**updateStartTime**](#updateStartTime)  
+* [element.**updateEndTime**](#updateEndTime)  
+* [element.**duration**](#duration)  
 
-[Methods](#methods)
-* [element.**onMount**](#asd)
-* [element.**onUnmount**](#asd)
-* [element.**onUpdate**](#asd)
-* [element.**onBeforeUpdate**](#asd)
-* [element.**onAftetrUpdate**](#asd)
-* [element.**update**](#asd)
+[Methods](#methods)  
+* [element.**onMount**](#onMount)  
+* [element.**onUnmount**](#onUnmount)  
+* [element.**onUpdate**](#onUpdate)  
+* [element.**onBeforeUpdate**](#onBeforeUpdate)  
+* [element.**onAftetrUpdate**](#onAftetrUpdate)  
+* [element.**update**](#update)  
 
 ### Properties
 
-[#](#id) _(readonly)_ element.**id**
+<a name="id">[#](#element-id)</a> _(readonly)_ element.**id**
 
 Is a unique identifier of an element.
 
 Default value: Auto generated integer  
 Type: number  
 
-[#](#asd) element.**mountTime**
+<a name="mountTime">[#](#mountTime)</a> element.**mountTime**
 
 A point in time when element should be added to the timeline
 
 Default value: 0  
 Type: number  
 
-[#](#asd) element.**unmountTime**
+<a name="unmountTime">[#](#unmountTime)</a> element.**unmountTime**
 
 A point in time when element should be removed from the timeline
 
 Default value: 0  
 Type: number  
     
-[#](#asd) element.**updateStartTime**
+<a name="updateStartTime">[#](#updateStartTime)</a> element.**updateStartTime**
 
 A point in time when element should start to receive updates
 
 Default value: 0  
 Type: number  
 
-[#](#asd) element.**updateEndTime**
+<a name="updateEndTime">[#](#updateEndTime)</a> element.**updateEndTime**
 
 A point in time when element should stop to receive updates
 
 Default value: 0  
 Type: number  
 
-[#](#asd) element.**duration**
+<a name="duration">[#](#duration)</a> element.**duration**
 
 The range between [`element.mountTime`](#asd) and [`element.unmountTime`](#asd)
 
@@ -61,7 +61,7 @@ Type: number
 
 ### Methods
 
-[#](#asd) element.**onMount(callback)**
+<a name="onMount">[#](#onMount)</a> element.**onMount(callback)**
 
 Is a lifecycle hook that will trigger callback function when element should be mounted to the timeline
 
@@ -104,7 +104,7 @@ element.update(1000); // At this point of time onMount will fire registered call
 
 ```
 
-[#](#asd) element.**onUnmount(callback)**
+<a name="onUnmount">[#](#onUnmount)</a> element.**onUnmount(callback)**
 
 Is a lifecycle hook that will trigger callback function when element should be removed from the timeline
 
@@ -147,7 +147,7 @@ element.update(4000); // At this point of time onUnmount will fire registered ca
 
 ```
 
-[#](#asd) element.**onUpdate(callback)**
+<a name="onUpdate">[#](#onUpdate)</a> element.**onUpdate(callback)**
 
 Is a lifecycle hook that will trigger callback function when element is within update range time.
 
@@ -204,7 +204,7 @@ element.update(4000);
 
 ```
 
-[#](#asd) element.**onBeforeUpdate(callback)**
+<a name="onBeforeUpdate">[#](#onBeforeUpdate)</a> element.**onBeforeUpdate(callback)**
 
 Is a lifecycle hook that will trigger callback function **only once** when element is before update time and after mount time. This callback will not be triggered if element has never been mounted to the timeline.
 
@@ -248,7 +248,7 @@ element.update(1400);
 
 ```
 
-[#](#asd) element.**onAfterUpdate(callback)**
+<a name="onAfterUpdate">[#](#onAfterUpdate)</a> element.**onAfterUpdate(callback)**
 
 Is a lifecycle hook that will trigger callback function **only once** when element is after update time and before unmount time. This callback will not be triggered if element has never been mounted to the timeline.
 
@@ -292,7 +292,7 @@ element.update(3400);
 
 ```
 
-[#](#asd) element.**update(elapsedTime)**
+<a name="update">[#](#update)</a> element.**update(elapsedTime)**
 
 Is a method that should update element
 
