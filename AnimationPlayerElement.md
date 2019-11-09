@@ -1,9 +1,19 @@
 ### API Reference
-Properties
-* id
-* mountTime
-* unmountTIme
-Methods
+[Properties](#asd)
+* [element.**id**](#asd)
+* [element.**mountTime**](#asd)
+* [element.**unmountTime**](#asd)
+* [element.**updateStartTime**](#asd)
+* [element.**updateEndTime**](#asd)
+* [element.**duration**](#asd)
+
+[Methods](#asd)
+* [element.**onMount**](#asd)
+* [element.**onUnmount**](#asd)
+* [element.**onUpdate**](#asd)
+* [element.**onBeforeUpdate**](#asd)
+* [element.**onAftetrUpdate**](#asd)
+* [element.**update**](#asd)
 
 ### Properties
 
