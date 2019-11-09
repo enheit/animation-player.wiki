@@ -7,10 +7,11 @@ updateStartTime
 updateEndTime  
 duration  
 
+Lifecycle hooks
 onMount  
 onBeforeUpdate  
-onAfterUpdate  
-onUnmount  
-onPlay  
-onPause  
+onUpdate
+onUnmount
+
+ 
 update  
