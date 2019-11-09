@@ -32,6 +32,45 @@ The range between [`element.mountTime`](#asd) and [`element.unmountTime`](#asd)
 
 Is a lifecycle hook that will trigger callback function when element should be mounted to the timeline
 
+> Note that callback function will not be triggered if you do not register it
+
+Parameters
+
+callback _(required)_ - is a function that will be called after element has been added to the timeline
+
+Typings
+
+```
+onMount(() => void): void
+```
+
+Example
+
+```javascript
+// Create config file for AnimationPlayerElement
+const config = {
+  mountTime: 1000, // The moment when element should be added to the timeline
+  updateStartTime: 2000,
+  updateEndTime: 3000,
+  unmountTime: 4000,
+};
+
+// Create AnimationPlayerElement
+const element = AnimationPlayerElement(config);
+
+// Register onMount callback and provide a callback function
+element.onMount(() => {
+   console.log('The element has mounted!');
+});
+
+// Start to update element
+// Note: The update function receives elapsed seconds as argument in milliseconds.
+element.update(500);
+element.update(900);
+element.update(1000); // At this point of time onMount will fire registered callback
+
+```
+
 [#](#asd) element.**onUnmount(callback)**
 
 Is a lifecycle hook that will trigger callback function when element should be removed from the timeline
