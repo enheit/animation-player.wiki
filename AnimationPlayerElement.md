@@ -1,3 +1,10 @@
+### API Reference
+Properties
+* id
+* mountTime
+* unmountTIme
+Methods
+
 ### Properties
 
 [#](#id) _(readonly)_ element.**id**
