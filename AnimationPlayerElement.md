@@ -1,5 +1,5 @@
 ### API Reference
-[Properties](#asd)
+[Properties](#properties)
 * [element.**id**](#asd)
 * [element.**mountTime**](#asd)
 * [element.**unmountTime**](#asd)
@@ -7,7 +7,7 @@
 * [element.**updateEndTime**](#asd)
 * [element.**duration**](#asd)
 
-[Methods](#asd)
+[Methods](#methods)
 * [element.**onMount**](#asd)
 * [element.**onUnmount**](#asd)
 * [element.**onUpdate**](#asd)
