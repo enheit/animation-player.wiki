@@ -279,3 +279,38 @@ element.update(3400);
 [#](#asd) element.**update(elapsedTime)**
 
 Is a method that should update element
+
+Parameters
+
+elapsedTime _(required)_ - is a positive number that tells how much time has passed in milliseconds.
+
+Typings
+
+```
+update(elapsedTime: number): void
+```
+
+Example
+
+```javascript
+// Create config file for AnimationPlayerElement
+const config = {
+  mountTime: 1000,
+  updateStartTime: 2000,
+  updateEndTime: 3000,
+  unmountTime: 4000,
+};
+
+// Create AnimationPlayerElement
+const element = AnimationPlayerElement(config);
+
+element.update(500);
+element.update(1000); // onMount callback should be called if registered
+element.update(1500); // onBeforeUpdate callback should be called
+element.update(2000); // onUpdate callback should be called if registered
+element.update(2500); // onUpdate callback should be called if registered
+element.update(3000); // onUpdate callback should be called if registered
+element.update(3500); // onAfterUpdate callback should be called
+element.update(4000); // onUnmount callback should be called if registered
+
+```
