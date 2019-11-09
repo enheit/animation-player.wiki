@@ -21,27 +21,43 @@
 
 Is a unique identifier of an element.
 
+Default value: Auto generated integer  
+Type: number  
+
 [#](#asd) element.**mountTime**
 
 A point in time when element should be added to the timeline
 
+Default value: 0  
+Type: number  
+
 [#](#asd) element.**unmountTime**
 
 A point in time when element should be removed from the timeline
+
+Default value: 0  
+Type: number  
     
 [#](#asd) element.**updateStartTime**
 
 A point in time when element should start to receive updates
 
+Default value: 0  
+Type: number  
 
 [#](#asd) element.**updateEndTime**
 
 A point in time when element should stop to receive updates
 
+Default value: 0  
+Type: number  
+
 [#](#asd) element.**duration**
 
 The range between [`element.mountTime`](#asd) and [`element.unmountTime`](#asd)
- 
+
+Default value: 0  
+Type: number  
 
 ### Methods
 
