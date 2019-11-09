@@ -180,7 +180,7 @@ Get the element from the timeline by element id
 
 Parameters
 
-id _(required)_ - describe parameter
+id _(required)_ - The id of the AnimationPlayerElement
 
 Typings
 
