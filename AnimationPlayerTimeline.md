@@ -36,7 +36,7 @@ A point in time where last element of the timeline should be unmounted
 Default value: 0  
 Type: number 
 
-<a name="duration">[#](#duration)</a> timeline.**duration**
+<a name="duration">[#](#duration)</a> _(readonly)_ timeline.**duration**
 
 The range between mount time of the first element and unmount time of the last element on the timeline
 
