@@ -5,33 +5,36 @@
 
 ## [AnimationPlayer](https://github.com/enheit/animation-player/wiki/AnimationPlayer)
 
-* defaultSpeed  
-* speed  
-* speedScale  
-* maxSpeed  
-* minSPeed  
-* startTime  
-* endTime  
-* play  
-* pause  
-* stop  
-* increaseSpeed  
-* decreaseSpeed  
-* resetSpeed  
-* from  
-* createTimeline  
-* removeTimeline  
-* removeAllTimelines  
-* clearTimeline  
-* createElement  
-* addElement  
-* removeElement  
-* onPlay  
-* onPause  
-* onStop  
-* onFinish  
-* updateTimings  
-* update  
+[Properties](https://github.com/enheit/animation-player/wiki/AnimationPlayer#properties)  
+* [player.**defaultSpeed**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#defaultSpeed)  
+* [player.**speed**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#speed)  
+* [player.**speedScale**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#speedScale)  
+* [player.**maxSpeed**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#maxSpeed)  
+* [player.**minSpeed**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#minSPeed)  
+* [player.**startTime**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#startTime)  
+* [player.**endTime**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#endTime)  
+
+[Methods](https://github.com/enheit/animation-player/wiki/AnimationPlayer#methods)  
+* [player.**play**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#play)  
+* [player.**pause**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#pause)  
+* [player.**stop**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#stop)  
+* [player.**increaseSpeed**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#increaseSpeed)  
+* [player.**decreaseSpeed**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#decreaseSpeed)  
+* [player.**resetSpeed**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#resetSpeed)  
+* [player.**from**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#from)  
+* [player.**createTimeline**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#createTimeline)  
+* [player.**removeTimeline**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#removeTimeline)  
+* [player.**removeAllTimelines**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#removeAllTimelines)  
+* [player.**clearTimeline**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#clearTimeline)  
+* [player.**createElement**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#createElement)  
+* [player.**addElement**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#addElement)  
+* [player.**removeElement**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#removeElement)  
+* [player.**onPlay**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#onPlay)  
+* [player.**onPause**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#onPause)  
+* [player.**onStop**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#onStop)  
+* [player.**onFinish**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#onFinish)  
+* [player.**updateTimings**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#updateTimings)  
+* [player.**update**](https://github.com/enheit/animation-player/wiki/AnimationPlayer#update)   
 
 ## [AnimationPlayerTimeline](https://github.com/enheit/animation-player/wiki/AnimationPlayerTimeline)
 
