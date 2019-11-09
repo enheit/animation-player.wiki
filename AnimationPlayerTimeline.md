@@ -1,42 +1,42 @@
 ### API Reference
 
-[Properties](#asd)
-* [timeline.**id**](#asd)  
-* [timeline.**startTime**](#asd)  
-* [timeline.**endTime**](#asd)  
-* [timeline.**duration**](#asd)
+[Properties](#properties)
+* [timeline.**id**](#id)  
+* [timeline.**startTime**](#startTime)  
+* [timeline.**endTime**](#endTime)  
+* [timeline.**duration**](#durationsd)
 
-[Methods](#asd)
-* [timeline.**addElement**](#asd)  
-* [timeline.**removeElement**](#asd)  
-* [timeline.**removeAllElements**](#asd)  
-* [timeline.**getElement**](#asd)  
-* [timeline.**getAllElements**](#asd)  
-* [timeline.**update**](#asd)  
+[Methods](#methods)
+* [timeline.**addElement**](#addElement)  
+* [timeline.**removeElement**](#removeElement)  
+* [timeline.**removeAllElements**](#removeAllElements)  
+* [timeline.**getElement**](#getElement)  
+* [timeline.**getAllElements**](#getAllElements)  
+* [timeline.**update**](#update)  
 
 ### Properties
-[#](#asd) _(readonly)_ timeline.**id**
+<a name="id">[#](#id)</a> _(readonly)_ timeline.**id**
 
 Description goes here
 
 Default value: -1  
 Type: number 
 
-[#](#asd) timeline.**startTime**
+<a name="startTime">[#](#startTime)</a> timeline.**startTime**
 
 Description goes here
 
 Default value: -1  
 Type: number 
 
-[#](#asd) timeline.**endTime**
+<a name="endTime">[#](#endTime)</a> timeline.**endTime**
 
 Description goes here
 
 Default value: -1  
 Type: number 
 
-[#](#asd) timeline.**duration**
+<a name="duration">[#](#duration)</a> timeline.**duration**
 
 Description goes here
 
@@ -45,7 +45,7 @@ Type: number
 
 ### Methods
 
-[#](#asd) timeline.**addElement(element)**
+<a name="addElement">[#](#addElement)</a> timeline.**addElement(element)**
 
 Description goes here
 
@@ -67,7 +67,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) timeline.**removeElement(id)**
+<a name="removeElement">[#](#removeElement)</a> timeline.**removeElement(id)**
 
 Description goes here
 
@@ -89,7 +89,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) timeline.**removeAllElements()**
+<a name="removeAllElements">[#](#removeAllElements)</a> timeline.**removeAllElements()**
 
 Description goes here
 
@@ -107,7 +107,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) timeline.**getElement(id)**
+<a name="getElement">[#](#getElement)</a> timeline.**getElement(id)**
 
 Description goes here
 
@@ -129,7 +129,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) timeline.**getAllElements()**
+<a name="getAllElements">[#](#getAllElements)</a> timeline.**getAllElements()**
 
 Description goes here
 
@@ -147,7 +147,7 @@ Example
 // Example goes here
 ```
 
-[#](#asd) timeline.**update(elapsedTime)**
+<a name="update">[#](#update)</a> timeline.**update(elapsedTime)**
 
 Description goes here
 
