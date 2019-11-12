@@ -168,14 +168,24 @@ Example
 ```javascript
 const player = new AnimationPlayer();
 
-console.log(player.speed);
+// Set the new max speed boundary
+player.maxSpeed = 2;
+
+console.log(player.speed); // 1
+console.log(player.speedScale); // 1.1
+
+player.increaseSpeed();
+console.log(player.speed); // 1.1
+
+player.increaseSpeed();
+console.log(player.speed); // 1.2100000000000002
 ```
 
 <a name="decreaseSpeed">[#](#decreaseSpeed)</a> player.**decreaseSpeed()**
 
-Description goes here
+Increase playback speed by [`speedScale`](#speedScale).
 
-> Note goes here
+> If [`speed`](#speed) is equal to the [`minSpeed`](#minSpeed) then [`decreaseSpeed`](#decreaseSpeed) has no effect
 
 Typings
 
@@ -186,14 +196,21 @@ decreaseSpeed(): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+console.log(player.speed); // 1
+console.log(player.speedScale); // 1.1
+
+player.decreaseSpeed();
+console.log(player.speed); // 0.9090909090909091
+
+player.decreaseSpeed();
+console.log(player.speed); // 0.8264462809917354
 ```
 
 <a name="resetSpeed">[#](#resetSpeed)</a> player.**resetSpeed()**
 
-Description goes here
-
-> Note goes here
+Reset speed to the initial value
 
 Typings
 
@@ -204,7 +221,21 @@ resetSpeed(): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+console.log(player.speed); // 1
+console.log(player.speedScale); // 1.1
+console.log(player.defaultSpeed); // 1
+
+player.decreaseSpeed();
+console.log(player.speed); // 0.9090909090909091
+
+player.decreaseSpeed();
+console.log(player.speed); // 0.8264462809917354
+
+player.resetSpeed();
+console.log(player.speed); // 1
+
 ```
 
 <a name="from">[#](#from)</a> player.**from(elapsedTime[, isNormalized])**
