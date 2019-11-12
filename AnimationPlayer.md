@@ -34,51 +34,51 @@
 ### Properties
 <a name="defaultSpeed">[#](#defaultSpeed)</a> player.**defaultSpeed**
 
-Description goes here
+The initial value of playback speed. 
 
-Default value: -1  
+Default value: 1  
 Type: number 
 
 <a name="speed">[#](#speed)</a> player.**speed**
 
-Description goes here
+Current animation playback speed
 
-Default value: -1  
+Default value: 1  
 Type: number 
 
 <a name="speedScale">[#](#speedScale)</a> player.**speedScale**
 
-Description goes here
+The step of speed scaling
 
-Default value: -1  
+Default value: 1.1  
 Type: number 
 
 <a name="maxSpeed">[#](#maxSpeed)</a> player.**maxSpeed**
 
-Description goes here
+The top speed boundary
 
-Default value: -1  
+Default value: 1  
 Type: number 
 
 <a name="minSpeed">[#](#minSpeed)</a> player.**minSpeed**
 
-Description goes here
+The bottom speed boundary
 
-Default value: -1  
+Default value: 0.1  
 Type: number 
 
-<a name="startTime">[#](#startTime)</a> player.**startTime**
+<a name="startTime">[#](#startTime)</a> _(readonly)_ player.**startTime**
 
-Description goes here
+Time point when animation should start. Should always be `0`.
 
-Default value: -1  
+Default value: 0  
 Type: number 
 
-<a name="endTime">[#](#endTime)</a> player.**endTime**
+<a name="endTime">[#](#endTime)</a> _(readonly)_ player.**endTime**
 
-Description goes here
+Time point which refers to the `unmountTime` of the last element on the timeline.
 
-Default value: -1  
+Default value: 0  
 Type: number 
 
 ### Methods
