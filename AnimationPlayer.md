@@ -85,9 +85,7 @@ Type: number
 
 <a name="play">[#](#play)</a> player.**play()**
 
-Description goes here
-
-> Note goes here
+Start the animation player
 
 Typings
 
@@ -98,14 +96,14 @@ play(): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+player.play();
 ```
 
 <a name="pause">[#](#pause)</a> player.**pause()**
 
-Description goes here
-
-> Note goes here
+Pause the animation
 
 Typings
 
@@ -116,14 +114,19 @@ play(): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+player.play();
+console.log(player.isPlaying); // true
+
+player.pause();
+console.log(player.isPlaying); // false
+
 ```
 
 <a name="stop">[#](#stop)</a> player.**stop()**
 
-Description goes here
-
-> Note goes here
+Pause animation and move to the beginning
 
 Typings
 
@@ -134,14 +137,25 @@ stop(): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+player.createElement({ mountTime: 0, updateStartTime: 0, updateEndTime: 1000, unmountTime: 1000 });
+
+console.log(player.progress); // 0
+
+player.play();
+// 0.1 sec
+console.log(player.progress); // 0.1
+
+player.stop();
+console.log(player.progress); // 0
 ```
 
 <a name="increaseSpeed">[#](#increaseSpeed)</a> player.**increaseSpeed()**
 
-Description goes here
+Increase playback speed by [`speedScale`](#speedScale).
 
-> Note goes here
+> If [`speed`](#speed) is equal to the [`maxSpeed`](#maxSpeed) then [`increaseSpeed`](#increaseSpeed) has no effect
 
 Typings
 
@@ -152,7 +166,9 @@ increaseSpeed(): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+console.log(player.speed);
 ```
 
 <a name="decreaseSpeed">[#](#decreaseSpeed)</a> player.**decreaseSpeed()**
