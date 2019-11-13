@@ -514,13 +514,11 @@ console.log(player.duration); // 0
 
 <a name="onPlay">[#](#onPlay)</a> player.**onPlay(callback)**
 
-Description goes here
-
-> Note goes here
+Register callback that will be called after player starts to play
 
 Parameters
 
-callback (required) - Parameter desc goes here
+callback (required) - A callback function that will be called on player start
 
 Typings
 
@@ -531,18 +529,25 @@ onPlay(() => void): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+player.createElement({ mountStart: 0, updateStartTime: 0, updateEndTime: 1000, unmountTime: 1000 });
+
+player.onPlay(() => {
+  console.log('On play!');
+});
+
+player.play(); // trigger onPlay callback, if it was registered
+
 ```
 
 <a name="onPause">[#](#onPause)</a> player.**onPause(callback)**
 
-Description goes here
-
-> Note goes here
+Register callback that will be called on player pause
 
 Parameters
 
-callback (required) - Parameter desc goes here
+callback (required) - A callback function that will be called on player pause
 
 Typings
 
@@ -553,18 +558,26 @@ onPause(() => void): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+player.createElement({ mountStart: 0, updateStartTime: 0, updateEndTime: 1000, unmountTime: 1000 });
+
+player.onPause(() => {
+  console.log('On pause!');
+});
+
+player.play();
+
+player.pause(); // trigger onPause callback, if it was registered
 ```
 
 <a name="onStop">[#](#onStop)</a> player.**onStop(callback)**
 
-Description goes here
-
-> Note goes here
+Register callback that will be called on player stop
 
 Parameters
 
-callback (required) - Parameter desc goes here
+callback (required) - A callback function that will be called on player stop
 
 Typings
 
@@ -575,18 +588,26 @@ onStop(() => void): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+player.createElement({ mountStart: 0, updateStartTime: 0, updateEndTime: 1000, unmountTime: 1000 });
+
+player.onStop(() => {
+  console.log('On stop!');
+});
+
+player.play();
+
+player.pause(); // trigger onPause callback, if it was registered
 ```
 
 <a name="onFinish">[#](#onFinish)</a> player.**onFinish(callback)**
 
-Description goes here
-
-> Note goes here
+Register callback that will be called when animation player rich the end of the animation
 
 Parameters
 
-callback (required) - Parameter desc goes here
+callback (required) - A callback function that will be called when animation player rich the end of the animation
 
 Typings
 
@@ -597,14 +618,22 @@ onFinish(() => void): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+player.createElement({ mountStart: 0, updateStartTime: 0, updateEndTime: 1000, unmountTime: 1000 });
+
+// Triggers when player animation rich the end of the animation
+player.onFinish(() => {
+  console.log('On finish!');
+});
+
+player.play();
+// wait to the end of the animation
 ```
 
 <a name="updateTimings">[#](#updateTimings)</a> player.**updateTimings()**
 
 Description goes here
-
-> Note goes here
 
 Typings
 
