@@ -275,9 +275,9 @@ console.log(player.elapsedTime); // 600 ms
 
 <a name="createTimeline">[#](#createTimeline)</a> player.**createTimeline()**
 
-Description goes here
+Create and add a new timeline to the player.
 
-> Note goes here
+> In most cases you don't need to create additional timeline. 
 
 Typings
 
@@ -288,14 +288,15 @@ createTimeline(): number
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+const timelineId = player.createTimeline();
+console.log(timelineId); // 2
 ```
 
 <a name="removeTimeline">[#](#removeTimeline)</a> player.**removeTimeline(id)**
 
-Description goes here
-
-> Note goes here
+Remove timeline and elements of this timeline from the player
 
 Parameters
 
@@ -310,14 +311,28 @@ removeTimeline(id?: number): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+const timelineId = player.createTimeline();
+console.log(timelineId); // 2
+
+// By default createElement creates AnimationPlayerElement and add this element to the default timeline 
+player.createElement({ mountTime: 0, updateStartTime: 0, updateEndTime: 1000, unmountTime: 1000 });
+
+// Create AnimationPlayerElement on the different timeline by providing timelindId
+player.createElement({ mountTime: 2000, updateStartTime: 2000, updateEndTime: 3000, unmountTime: 3000 }, timelineId);
+
+console.log(player.duration); // 3000
+
+// Remove specific timeline and all related elements
+player.removeTimeline(timelineId);
+
+console.log(player.duration); // 2000
 ```
 
 <a name="removeAllTimelines">[#](#removeAllTimelines)</a> player.**removeAllTimelines()**
 
-Description goes here
-
-> Note goes here
+Remove all timelines from the player
 
 Typings
 
@@ -328,18 +343,34 @@ removeAllTimelines(): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+const timelineId = player.createTimeline();
+console.log(timelineId); // 2
+
+// By default createElement creates AnimationPlayerElement and add this element to the default timeline 
+player.createElement({ mountTime: 0, updateStartTime: 0, updateEndTime: 1000, unmountTime: 1000 });
+
+// Create AnimationPlayerElement on the different timeline by providing timelindId
+player.createElement({ mountTime: 2000, updateStartTime: 2000, updateEndTime: 3000, unmountTime: 3000 }, timelineId);
+
+console.log(player.duration); // 3000
+
+// Remove all timelines and their elements
+player.removeAllTimelines();
+
+console.log(player.duration); // 0
 ```
 
 <a name="clearTimeline">[#](#clearTimeline)</a> player.**clearTimeline(id)**
 
-Description goes here
+Remove all elements from the timeline
 
-> Note goes here
+> If parameter is not specified then removes elements from the default timeline
 
 Parameters
 
-id (optional) - Parameter desc goes here
+id (optional) - The id of a timeline
 
 Typings
 
@@ -350,19 +381,44 @@ clearTimeline(id?: number): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+const timelineId = player.createTimeline();
+console.log(timelineId); // 2
+
+// By default createElement creates AnimationPlayerElement and add this element to the default timeline 
+player.createElement({ mountTime: 0, updateStartTime: 0, updateEndTime: 1000, unmountTime: 1000 });
+
+// Create AnimationPlayerElement on the different timeline by providing timelindId
+player.createElement({ mountTime: 2000, updateStartTime: 2000, updateEndTime: 3000, unmountTime: 3000 }, timelineId);
+
+console.log(player.duration); // 3000
+
+// If timeline id is not provided then it removes default timeline
+player.clearTimeline();
+
+console.log(player.duration); // 3000
+
+player.clearTimeline(timelineId);
+
+console.log(player.duration); // 0
+
+// Add an element to the specific timeline
+player.createElement({ mountTime: 0, updateStartTime: 0, updateEndTime: 500, unmountTime: 500 }, timelineId);
+
+console.log(player.duration); // 500
 ```
 
 <a name="createElement">[#](#createElement)</a> player.**createElement(elementConfig[, timelineId])**
 
-Description goes here
+Create and add element to the timeline
 
-> Note goes here
+> By default it adds element to the default timeline
 
 Parameters
 
-elementConfig (required) - Parameter desc goes here
-timelineId (optional) - Parameter desc goes here
+elementConfig (required) - An object which describes lifetime of the element. (`mountTime` - A point in the time when element should be added to the scene, `updateStartTime` - The point in the time when element should start to receive updates, `updateEndTime` - A point in the time when element should stop receiving updates. `unmountTime` - A point in the time when element should be removed from the scene)  
+timelineId (optional) - Id of a timeline
 
 Typings
 
@@ -373,42 +429,57 @@ createElement(eleemntConfig: ElementConfig, timelineId?: number): AnimationPlaye
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+const timelineId = player.createTimeline();
+console.log(timelineId); // 2
+
+// By default createElement creates AnimationPlayerElement and add this element to the default timeline 
+player.createElement({ mountTime: 0, updateStartTime: 0, updateEndTime: 1000, unmountTime: 1000 });
+
+// Create AnimationPlayerElement on the different timeline by providing timelindId
+player.createElement({ mountTime: 2000, updateStartTime: 2000, updateEndTime: 3000, unmountTime: 3000 }, timelineId);
+
+console.log(player.duration); // 3000
 ```
 
-<a name="addElement">[#](#addElement)</a> player.**addElement(elementConfig[, timelineId])**
+<a name="addElement">[#](#addElement)</a> player.**addElement(element[, timelineId])**
 
-Description goes here
+Add AnimationPlayerElement to the timeline
 
-> Note goes here
+> By default it adds element to the default timeline
 
 Parameters
 
-elementConfig (required) - Parameter desc goes here
+element (required) - Parameter desc goes here
 timelineId (optional) - Parameter desc goes here
 
 Typings
 
 ```
-addElement(eleemntConfig: ElementConfig, timelineId?: number): void
+addElement(element: AnimationPlayerElement, timelineId?: number): void
 ```
 
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+const element = new AnimationPlayerElement({ mountTime: 0, updateStartTime: 0, updateEndTime: 1000, unmountTime: 1000});
+
+player.addElement(element);
 ```
 
 <a name="removeElement">[#](#removeElement)</a> player.**removeElement(id[, timelineId])**
 
-Description goes here
+Remove particular element from the timeline by element id
 
-> Note goes here
+> By default removes element from the default timeline
 
 Parameters
 
-id (required) - Parameter desc goes here
-timelineId (optional) - Parameter desc goes here
+id (required) - Id of the AnimationPlayerElement
+timelineId (optional) - Id of the AnimationPlayerTimeline
 
 Typings
 
@@ -419,7 +490,29 @@ removeElement(id: number, timelineId?: number): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+const timelineId = player.createTimeline();
+console.log(timelineId); // 2
+
+// By default createElement creates AnimationPlayerElement and add this element to the default timeline 
+const element1 = player.createElement({ mountTime: 0, updateStartTime: 0, updateEndTime: 1000, unmountTime: 1000 });
+const element2 = player.createElement({ mountTime: 0, updateStartTime: 0, updateEndTime: 4000, unmountTime: 4000 });
+
+// Create AnimationPlayerElement on the different timeline by providing timelindId
+const element3 = player.createElement({ mountTime: 2000, updateStartTime: 2000, updateEndTime: 3000, unmountTime: 3000 }, timelineId);
+
+console.log(player.duration); // 4000
+
+player.removeElement(element2.id);
+console.log(player.duration); // 3000
+
+player.removeElement(element3.id, timelineId);
+console.log(player.duration); // 1000
+
+player.removeElement(element1.id);
+console.log(player.duration); // 0
+
 ```
 
 <a name="onPlay">[#](#onPlay)</a> player.**onPlay(callback)**
