@@ -633,25 +633,16 @@ player.play();
 
 <a name="updateTimings">[#](#updateTimings)</a> player.**updateTimings()**
 
-Description goes here
-
+Is a helper function that updates timing of the player. This function should never been called manually.
 Typings
 
 ```
 updateTimings(): void
 ```
 
-Example
-
-```javascript
-// Example goes here
-```
-
 <a name="update">[#](#update)</a> player.**update()**
 
-Description goes here
-
-> Note goes here
+The `update` method should be used within `requestAnimationFrame` to update animation. If you not register this function the animation player will not work.
 
 Typings
 
@@ -662,5 +653,15 @@ update(): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+updateRAF();
+
+function updateRAF() {
+  requestAnimationFrame(() => {
+    player.update();
+
+    updateRAF();
+  });
+}
 ```
