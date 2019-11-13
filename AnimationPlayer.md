@@ -396,16 +396,13 @@ console.log(player.duration); // 3000
 
 // If timeline id is not provided then it removes default timeline
 player.clearTimeline();
-
 console.log(player.duration); // 3000
 
 player.clearTimeline(timelineId);
-
 console.log(player.duration); // 0
 
 // Add an element to the specific timeline
 player.createElement({ mountTime: 0, updateStartTime: 0, updateEndTime: 500, unmountTime: 500 }, timelineId);
-
 console.log(player.duration); // 500
 ```
 
