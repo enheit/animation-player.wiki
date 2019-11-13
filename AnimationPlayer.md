@@ -240,14 +240,14 @@ console.log(player.speed); // 1
 
 <a name="from">[#](#from)</a> player.**from(elapsedTime[, isNormalized])**
 
-Description goes here
+Rewinds the player to a specific point on the timeline. 
 
-> Note goes here
+> If you call this method during animation the scene will be paused
 
 Parameters
 
-elapsedTime (required) - Parameter desc goes here
-isNormalized (optional) - Parameter desc goes here
+elapsedTime (required) - The time passed from the beginning of the animation. Either [0, 1] or [`player.startTime`, `player.endTime`]. By default it accepts [0, 1].
+isNormalized (optional) - If the value is set to `true` than `elapsedTime` should be in range between [0, 1], otherwise `elapsedTime` is a value between `player.startTime` and `player.endTime`. By default `isNormalized` is set to `true`.
 
 Typings
 
@@ -258,7 +258,19 @@ from(elapsedTime: number, isNormalized: boolean = true): void
 Example
 
 ```javascript
-// Example goes here
+const player = new AnimationPlayer();
+
+player.createElement({ mountTime: 0, updateStartTime: 0, updateEndTime: 1000, unmountTime: 1000 });
+
+console.log(player.progress); // 0
+
+player.from(0.3);
+console.log(player.progress); // 0.3
+console.log(player.elapsedTime); // 300 ms
+
+player.from(600, false);
+console.log(player.progress); // 0.6
+console.log(player.elapsedTime); // 600 ms
 ```
 
 <a name="createTimeline">[#](#createTimeline)</a> player.**createTimeline()**
