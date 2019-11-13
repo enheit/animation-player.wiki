@@ -246,7 +246,7 @@ Rewinds the player to a specific point on the timeline.
 
 Parameters
 
-elapsedTime (required) - The time passed from the beginning of the animation. Either [0, 1] or [`player.startTime`, `player.endTime`]. By default it accepts [0, 1].
+elapsedTime (required) - The time passed from the beginning of the animation. Either [0, 1] or [`player.startTime`, `player.endTime`]. By default it accepts [0, 1].  
 isNormalized (optional) - If the value is set to `true` than `elapsedTime` should be in range between [0, 1], otherwise `elapsedTime` is a value between `player.startTime` and `player.endTime`. By default `isNormalized` is set to `true`.
 
 Typings
